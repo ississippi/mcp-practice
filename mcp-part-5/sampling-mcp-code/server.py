@@ -12,7 +12,7 @@ async def summarize_document(document_text: str, ctx: Context) -> str:
         system_prompt="You are an expert summarizer. Extract the key ideas and summarize them.",
         temperature=0.7,
         max_tokens=300,
-        model_preferences="gpt-4o"
+        model_preferences="gpt-5o"
     )
     # Extract the generated summary text from the response
     summary = response.text.strip()

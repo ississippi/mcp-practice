@@ -18,4 +18,5 @@ members = [
     "mcp-part-3",
     "mcp-part-4/job_server_project",
     "mcp-part-5/sampling-mcp-code/sampling_demo",
+    "mcp-part-6/roots",
 ]
